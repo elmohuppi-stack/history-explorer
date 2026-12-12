@@ -1,0 +1,5 @@
+{
+  "$schema": "../../schema/region.schema.json",
+  "id": "europe",
+  "title": { "de": "Europa", "en": "Europe" }
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://history-explorer.example/schema/source.schema.json",
+  "title": "Quelle",
+  "description": "Ein Eintrag im Quellenverzeichnis (Literatur, Primärquelle, Fundstelle, Datensatz).",
+  "type": "object",
+  "required": ["id", "type", "title"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "id": { "$ref": "common.schema.json#/$defs/id" },
+    "type": {
+      "type": "string",
+      "enum": ["book", "chapter", "article", "website", "primary", "archaeological-site", "museum-object", "dataset"]
+    },
+    "authors": { "type": "array", "items": { "type": "string" } },
+    "editors": { "type": "array", "items": { "type": "string" } },
+    "title": { "type": "string", "minLength": 1 },
+    "containerTitle": {
+      "description": "Sammelband, Zeitschrift oder Website, in der die Quelle erschienen ist.",
+      "type": "string"
+    },
+    "year": { "$ref": "common.schema.json#/$defs/year" },
+    "publisher": { "type": "string" },
+    "place": { "type": "string" },
+    "pages": { "type": "string" },
+    "isbn": { "type": "string" },
+    "doi": { "type": "string" },
+    "url": { "type": "string", "format": "uri" },
+    "accessed": { "type": "string", "format": "date" },
+    "verified": {
+      "description": "true, sobald die Angaben am Original geprüft wurden.",
+      "type": "boolean",
+      "default": false
+    },
+    "note": { "type": "string" }
+  },
+  "if": { "properties": { "type": { "const": "website" } } },
+  "then": { "required": ["url", "accessed"] }
+}

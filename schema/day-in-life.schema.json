@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://history-explorer.example/schema/day-in-life.schema.json",
+  "title": "Ein Tag im Leben",
+  "description": "Tagesablauf einer fiktiven, aber auf Belegen beruhenden Person.",
+  "type": "object",
+  "required": ["id", "status", "timeslice", "region", "group", "setting", "person", "title", "intro", "stations"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "id": { "$ref": "common.schema.json#/$defs/id" },
+    "status": { "$ref": "common.schema.json#/$defs/status" },
+    "timeslice": { "$ref": "common.schema.json#/$defs/id" },
+    "region": { "$ref": "common.schema.json#/$defs/id" },
+    "group": { "$ref": "common.schema.json#/$defs/id" },
+    "setting": { "$ref": "common.schema.json#/$defs/setting" },
+    "season": {
+      "type": "string",
+      "enum": ["spring", "summer", "autumn", "winter"]
+    },
+    "person": {
+      "type": "object",
+      "required": ["name", "age", "role"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "type": "string" },
+        "age": { "type": "integer", "minimum": 0, "maximum": 100 },
+        "role": { "$ref": "common.schema.json#/$defs/localizedString" },
+        "household": { "$ref": "common.schema.json#/$defs/localizedString" }
+      }
+    },
+    "fictional": {
+      "description": "Die Person ist erfunden; ihr Alltag beruht auf Belegen. Wird im Frontend angezeigt.",
+      "const": true,
+      "default": true
+    },
+    "title": { "$ref": "common.schema.json#/$defs/localizedString" },
+    "intro": { "$ref": "common.schema.json#/$defs/localizedLevels" },
+    "stations": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "object",
+        "required": ["time", "title", "text", "evidence", "sources"],
+        "additionalProperties": false,
+        "properties": {
+          "time": {
+            "description": "Ungefähre Uhrzeit HH:MM oder Tagesabschnitt.",
+            "anyOf": [
+              { "type": "string", "pattern": "^([01][0-9]|2[0-3]):[0-5][0-9]$" },
+              { "enum": ["dawn", "morning", "noon", "afternoon", "evening", "night"] }
+            ]
+          },
+          "title": { "$ref": "common.schema.json#/$defs/localizedString" },
+          "text": { "$ref": "common.schema.json#/$defs/localizedLevels" },
+          "evidence": { "$ref": "common.schema.json#/$defs/evidence" },
+          "sources": { "$ref": "common.schema.json#/$defs/sourceRefs" },
+          "topics": { "$ref": "common.schema.json#/$defs/idList" },
+          "entries": {
+            "description": "Einträge, zu denen von dieser Station aus verlinkt wird.",
+            "$ref": "common.schema.json#/$defs/idList"
+          },
+          "media": { "$ref": "common.schema.json#/$defs/idList" }
+        }
+      }
+    }
+  }
+}

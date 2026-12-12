@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://history-explorer.example/schema/region.schema.json",
+  "title": "Region",
+  "description": "Ein geografischer Raum. Regionen können verschachtelt sein (parent).",
+  "type": "object",
+  "required": ["id", "title"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "id": { "$ref": "common.schema.json#/$defs/id" },
+    "title": { "$ref": "common.schema.json#/$defs/localizedString" },
+    "description": { "$ref": "common.schema.json#/$defs/localizedString" },
+    "parent": { "$ref": "common.schema.json#/$defs/id" },
+    "bbox": {
+      "description": "Ungefährer Ausschnitt [West, Süd, Ost, Nord] in WGS84 für spätere Karten.",
+      "type": "array",
+      "items": { "type": "number" },
+      "minItems": 4,
+      "maxItems": 4
+    }
+  }
+}

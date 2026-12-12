@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/topic.schema.json",
+  "id": "housing",
+  "order": 1,
+  "title": { "de": "Wohnen", "en": "Housing" },
+  "subtitle": { "de": "Häuser und Städte" },
+  "guidingQuestions": [
+    { "de": "Woraus waren die Häuser gebaut?" },
+    { "de": "Wie viele Menschen lebten in einem Raum oder Haus?" },
+    { "de": "Wie wurde geheizt, beleuchtet und Wasser beschafft?" }
+  ]
+}

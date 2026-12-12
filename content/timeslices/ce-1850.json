@@ -1,0 +1,8 @@
+{
+  "$schema": "../../schema/timeslice.schema.json",
+  "id": "ce-1850",
+  "anchorYear": 1850,
+  "range": { "start": 1830, "end": 1870, "fuzzy": true },
+  "title": { "de": "um 1850" },
+  "epochs": [{ "region": "central-europe", "label": { "de": "Industrialisierung" } }]
+}

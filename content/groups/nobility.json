@@ -1,0 +1,6 @@
+{
+  "$schema": "../../schema/group.schema.json",
+  "id": "nobility",
+  "title": { "de": "Adel", "en": "Nobility" },
+  "socialPosition": "upper"
+}

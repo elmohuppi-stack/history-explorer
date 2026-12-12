@@ -1,0 +1,6 @@
+{
+  "$schema": "../../schema/group.schema.json",
+  "id": "craftspeople",
+  "title": { "de": "Handwerkerinnen und Handwerker", "en": "Craftspeople" },
+  "socialPosition": "middle"
+}

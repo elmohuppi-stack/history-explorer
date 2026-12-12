@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/topic.schema.json",
+  "id": "work",
+  "order": 3,
+  "title": { "de": "Arbeit", "en": "Work" },
+  "subtitle": { "de": "Berufe und Handwerk" },
+  "guidingQuestions": [
+    { "de": "Welche Tätigkeiten gab es?" },
+    { "de": "Wie lange und unter welchen Bedingungen wurde gearbeitet?" },
+    { "de": "Ab welchem Alter arbeiteten Kinder?" }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://history-explorer.example/schema/group.schema.json",
+  "title": "Bevölkerungsgruppe",
+  "description": "Eine soziale Gruppe, aus deren Sicht ein Eintrag geschrieben ist.",
+  "type": "object",
+  "required": ["id", "title"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "id": { "$ref": "common.schema.json#/$defs/id" },
+    "title": { "$ref": "common.schema.json#/$defs/localizedString" },
+    "description": { "$ref": "common.schema.json#/$defs/localizedString" },
+    "socialPosition": {
+      "description": "Grobe Einordnung für Vergleiche arm/reich.",
+      "type": "string",
+      "enum": ["lower", "middle", "upper", "mixed"]
+    }
+  }
+}

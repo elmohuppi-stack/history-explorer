@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/topic.schema.json",
+  "id": "food",
+  "order": 2,
+  "title": { "de": "Ernährung", "en": "Food" },
+  "subtitle": { "de": "Essen und Landwirtschaft" },
+  "guidingQuestions": [
+    { "de": "Was wurde angebaut und gegessen?" },
+    { "de": "Was aßen arme und reiche Menschen?" },
+    { "de": "Wie wurde gekocht und haltbar gemacht?" }
+  ]
+}

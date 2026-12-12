@@ -1,0 +1,8 @@
+{
+  "$schema": "../../schema/timeslice.schema.json",
+  "id": "ce-1960",
+  "anchorYear": 1960,
+  "range": { "start": 1955, "end": 1965, "fuzzy": true },
+  "title": { "de": "um 1960" },
+  "epochs": [{ "region": "central-europe", "label": { "de": "Nachkriegszeit" } }]
+}

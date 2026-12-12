@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://history-explorer.example/schema/entry.schema.json",
+  "title": "Eintrag",
+  "description": "Ein Inhalt im Würfel Zeit × Region × Thema × Gruppe.",
+  "type": "object",
+  "required": ["id", "status", "topic", "region", "timeslice", "period", "group", "setting", "title", "summary", "statements"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "id": { "$ref": "common.schema.json#/$defs/id" },
+    "status": { "$ref": "common.schema.json#/$defs/status" },
+    "topic": { "$ref": "common.schema.json#/$defs/id" },
+    "region": { "$ref": "common.schema.json#/$defs/id" },
+    "timeslice": { "$ref": "common.schema.json#/$defs/id" },
+    "period": {
+      "description": "Genauer Zeitraum, für den die Aussagen gelten. Muss den Ankerpunkt des Zeitschnitts einschließen.",
+      "$ref": "common.schema.json#/$defs/yearRange"
+    },
+    "group": { "$ref": "common.schema.json#/$defs/id" },
+    "setting": { "$ref": "common.schema.json#/$defs/setting" },
+    "title": { "$ref": "common.schema.json#/$defs/localizedString" },
+    "summary": { "$ref": "common.schema.json#/$defs/localizedLevels" },
+    "statements": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "common.schema.json#/$defs/statement" }
+    },
+    "metrics": {
+      "type": "array",
+      "items": { "$ref": "common.schema.json#/$defs/metric" }
+    },
+    "media": { "$ref": "common.schema.json#/$defs/idList" },
+    "related": {
+      "description": "Verwandte Einträge, z. B. dasselbe Thema für eine andere Gruppe.",
+      "$ref": "common.schema.json#/$defs/idList"
+    },
+    "glossary": {
+      "description": "Begriffe, die im Glossar erklärt werden.",
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "authors": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "reviewedBy": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  }
+}

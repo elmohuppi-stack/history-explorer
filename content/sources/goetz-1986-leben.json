@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/source.schema.json",
+  "id": "goetz-1986-leben",
+  "type": "book",
+  "authors": ["Hans-Werner Goetz"],
+  "title": "Leben im Mittelalter vom 7. bis zum 13. Jahrhundert",
+  "year": 1986,
+  "publisher": "C. H. Beck",
+  "place": "München",
+  "verified": false,
+  "note": "Beispielquelle – Angaben und Seitenzahlen vor Freigabe am Original prüfen."
+}

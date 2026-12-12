@@ -1,0 +1,17 @@
+{
+  "name": "history-explorer",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "description": "Interaktive Reise durch den Alltag der Menschen",
+  "scripts": {
+    "validate": "node scripts/validate.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "ajv": "^8.20.0",
+    "ajv-formats": "^3.0.1"
+  }
+}

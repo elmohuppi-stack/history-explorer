@@ -1,0 +1,49 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "housing-ce-1200-peasants",
+  "status": "draft",
+  "topic": "housing",
+  "region": "central-europe",
+  "timeslice": "ce-1200",
+  "period": { "start": 1150, "end": 1250, "fuzzy": true },
+  "group": "peasants",
+  "setting": "rural",
+  "title": { "de": "Wohnen auf dem Dorf um 1200" },
+  "summary": {
+    "standard": { "de": "Die meisten Menschen lebten auf dem Land. Ihre Häuser bauten sie aus Holz, Lehm und Stroh – aus dem, was in der Umgebung zu finden war." },
+    "simple": { "de": "Die meisten Menschen wohnten auf dem Dorf. Ihre Häuser waren aus Holz, Lehm und Stroh." }
+  },
+  "statements": [
+    {
+      "text": { "de": "Bauernhäuser waren meist aus Holz gebaut; die Wände bestanden oft aus mit Lehm verschmiertem Flechtwerk, die Dächer waren mit Stroh oder Schilf gedeckt." },
+      "evidence": "archaeological",
+      "sources": ["roesener-1985-bauern"]
+    },
+    {
+      "text": { "de": "Geheizt und gekocht wurde an einer offenen Feuerstelle; einen Schornstein gab es meist nicht, der Rauch zog durch das Dach ab." },
+      "evidence": "reconstruction",
+      "sources": ["goetz-1986-leben"]
+    },
+    {
+      "text": { "de": "In manchen Regionen lebten Menschen und Vieh unter einem Dach (Wohnstallhaus)." },
+      "evidence": "archaeological",
+      "sources": ["roesener-1985-bauern"]
+    }
+  ],
+  "metrics": [
+    {
+      "key": "household_size",
+      "label": { "de": "Personen pro Haushalt" },
+      "min": 4,
+      "max": 8,
+      "unit": "persons",
+      "per": "household",
+      "evidence": "reconstruction",
+      "sources": ["goetz-1986-leben"],
+      "note": { "de": "Platzhalterwert – vor Freigabe fachlich prüfen." }
+    }
+  ],
+  "media": ["dorfhaus-1200"],
+  "glossary": ["Flechtwerk", "Wohnstallhaus"],
+  "authors": ["Redaktion"]
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://history-explorer.example/schema/topic.schema.json",
+  "title": "Thema",
+  "description": "Ein Lebensbereich wie Wohnen, Ernährung oder Arbeit.",
+  "type": "object",
+  "required": ["id", "title", "order"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "id": { "$ref": "common.schema.json#/$defs/id" },
+    "title": { "$ref": "common.schema.json#/$defs/localizedString" },
+    "subtitle": { "$ref": "common.schema.json#/$defs/localizedString" },
+    "description": { "$ref": "common.schema.json#/$defs/localizedString" },
+    "icon": { "type": "string" },
+    "order": { "type": "integer", "minimum": 0 },
+    "guidingQuestions": {
+      "description": "Leitfragen, die jeder Eintrag zu diesem Thema beantworten sollte.",
+      "type": "array",
+      "items": { "$ref": "common.schema.json#/$defs/localizedString" }
+    }
+  }
+}

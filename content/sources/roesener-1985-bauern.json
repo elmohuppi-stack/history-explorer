@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/source.schema.json",
+  "id": "roesener-1985-bauern",
+  "type": "book",
+  "authors": ["Werner Rösener"],
+  "title": "Bauern im Mittelalter",
+  "year": 1985,
+  "publisher": "C. H. Beck",
+  "place": "München",
+  "verified": false,
+  "note": "Beispielquelle – Angaben und Seitenzahlen vor Freigabe am Original prüfen."
+}

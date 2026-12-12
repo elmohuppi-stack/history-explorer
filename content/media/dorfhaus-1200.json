@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/media.schema.json",
+  "id": "dorfhaus-1200",
+  "file": "dorfhaus-1200.webp",
+  "type": "illustration",
+  "evidence": "artistic",
+  "aiGenerated": false,
+  "alt": { "de": "Ein Bauernhaus aus Holz und Lehm mit Strohdach, davor ein Garten und Hühner." },
+  "caption": { "de": "So könnte ein Bauernhaus um 1200 ausgesehen haben (künstlerische Darstellung)." },
+  "license": "CC-BY-SA-4.0",
+  "credit": "Platzhalter – Illustration noch nicht beauftragt",
+  "sources": ["roesener-1985-bauern"]
+}

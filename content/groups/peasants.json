@@ -1,0 +1,6 @@
+{
+  "$schema": "../../schema/group.schema.json",
+  "id": "peasants",
+  "title": { "de": "Bäuerinnen und Bauern", "en": "Peasants" },
+  "socialPosition": "lower"
+}

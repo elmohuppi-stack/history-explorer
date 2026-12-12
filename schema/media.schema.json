@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://history-explorer.example/schema/media.schema.json",
+  "title": "Medium",
+  "description": "Ein Bild, Diagramm oder Modell mit Lizenz und Belegstatus.",
+  "type": "object",
+  "required": ["id", "file", "type", "evidence", "alt", "license", "credit"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "id": { "$ref": "common.schema.json#/$defs/id" },
+    "file": {
+      "description": "Dateiname relativ zu content/media/files/.",
+      "type": "string",
+      "pattern": "^[a-z0-9-]+\\.(webp|avif|jpg|png|svg|glb)$"
+    },
+    "type": {
+      "type": "string",
+      "enum": ["photo", "illustration", "historical-image", "map", "diagram", "scan", "model3d"]
+    },
+    "evidence": { "$ref": "common.schema.json#/$defs/evidence" },
+    "aiGenerated": {
+      "description": "true, wenn das Bild ganz oder teilweise KI-generiert ist. Wird im Frontend angezeigt.",
+      "type": "boolean",
+      "default": false
+    },
+    "alt": {
+      "description": "Alternativtext für Screenreader (Pflicht).",
+      "$ref": "common.schema.json#/$defs/localizedString"
+    },
+    "caption": { "$ref": "common.schema.json#/$defs/localizedString" },
+    "license": {
+      "description": "SPDX-Kennung oder 'public-domain'.",
+      "type": "string",
+      "enum": ["CC0-1.0", "public-domain", "CC-BY-4.0", "CC-BY-SA-4.0", "CC-BY-3.0", "CC-BY-SA-3.0", "own-work"]
+    },
+    "credit": { "type": "string", "minLength": 1 },
+    "originUrl": { "type": "string", "format": "uri" },
+    "sources": {
+      "description": "Wissenschaftliche Grundlage einer Rekonstruktion oder Illustration.",
+      "$ref": "common.schema.json#/$defs/idList"
+    }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "aiGenerated": { "const": true } }, "required": ["aiGenerated"] },
+      "then": { "properties": { "evidence": { "const": "artistic" } } }
+    },
+    {
+      "if": { "properties": { "evidence": { "enum": ["reconstruction", "artistic"] } } },
+      "then": { "required": ["sources"] }
+    }
+  ]
+}

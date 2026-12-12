@@ -1,0 +1,8 @@
+{
+  "$schema": "../../schema/timeslice.schema.json",
+  "id": "ce-1200",
+  "anchorYear": 1200,
+  "range": { "start": 1150, "end": 1250, "fuzzy": true },
+  "title": { "de": "um 1200" },
+  "epochs": [{ "region": "central-europe", "label": { "de": "Hochmittelalter" } }]
+}

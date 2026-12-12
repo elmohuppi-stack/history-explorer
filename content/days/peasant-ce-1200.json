@@ -1,0 +1,48 @@
+{
+  "$schema": "../../schema/day-in-life.schema.json",
+  "id": "peasant-ce-1200",
+  "status": "draft",
+  "timeslice": "ce-1200",
+  "region": "central-europe",
+  "group": "peasants",
+  "setting": "rural",
+  "season": "summer",
+  "fictional": true,
+  "person": {
+    "name": "Konrad",
+    "age": 34,
+    "role": { "de": "Bauer, bewirtschaftet eine Hufe" },
+    "household": { "de": "Frau, drei Kinder, die Mutter" }
+  },
+  "title": { "de": "Ein Sommertag im Leben des Bauern Konrad" },
+  "intro": {
+    "standard": { "de": "Konrad ist erfunden. Sein Tag ist aber so beschrieben, wie er nach heutigem Wissen für viele Bauern um 1200 ausgesehen haben könnte." }
+  },
+  "stations": [
+    {
+      "time": "dawn",
+      "title": { "de": "Aufstehen mit der Sonne" },
+      "text": { "standard": { "de": "Der Tag beginnt mit dem Sonnenaufgang. Zuerst werden die Tiere versorgt." } },
+      "evidence": "reconstruction",
+      "sources": ["goetz-1986-leben"],
+      "topics": ["work"]
+    },
+    {
+      "time": "morning",
+      "title": { "de": "Arbeit auf dem Feld" },
+      "text": { "standard": { "de": "Im Sommer steht die Ernte an. Die ganze Familie hilft mit." } },
+      "evidence": "reconstruction",
+      "sources": ["roesener-1985-bauern"],
+      "topics": ["work", "food"]
+    },
+    {
+      "time": "evening",
+      "title": { "de": "Zurück im Haus" },
+      "text": { "standard": { "de": "Am Abend sitzt die Familie an der Feuerstelle. Es gibt Brei oder Brot." } },
+      "evidence": "reconstruction",
+      "sources": ["goetz-1986-leben"],
+      "topics": ["housing", "food"],
+      "entries": ["housing-ce-1200-peasants"]
+    }
+  ]
+}

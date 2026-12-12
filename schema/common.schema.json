@@ -1,0 +1,119 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://history-explorer.example/schema/common.schema.json",
+  "title": "Gemeinsame Definitionen",
+  "$defs": {
+    "id": {
+      "description": "Kleinbuchstaben, Ziffern und Bindestriche. Muss mit dem Dateinamen übereinstimmen.",
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "maxLength": 80
+    },
+    "idList": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/id" },
+      "uniqueItems": true
+    },
+    "sourceRefs": {
+      "description": "Verweise auf Quellen in content/sources/. Mindestens eine.",
+      "type": "array",
+      "items": { "$ref": "#/$defs/id" },
+      "uniqueItems": true,
+      "minItems": 1
+    },
+    "localizedString": {
+      "description": "Text in mehreren Sprachen. Deutsch ist Pflicht, weitere Sprachen über ISO-639-1-Kürzel.",
+      "type": "object",
+      "required": ["de"],
+      "properties": { "de": { "type": "string", "minLength": 1 } },
+      "propertyNames": { "pattern": "^[a-z]{2}$" },
+      "additionalProperties": { "type": "string", "minLength": 1 }
+    },
+    "localizedLevels": {
+      "description": "Text mit optionaler vereinfachter Fassung (Lesestufe).",
+      "type": "object",
+      "required": ["standard"],
+      "additionalProperties": false,
+      "properties": {
+        "standard": { "$ref": "#/$defs/localizedString" },
+        "simple": { "$ref": "#/$defs/localizedString" }
+      }
+    },
+    "year": {
+      "description": "Jahr als ganze Zahl. Negative Werte = v. Chr. (-500 = 500 v. Chr.). Es gibt kein Jahr 0.",
+      "type": "integer",
+      "not": { "const": 0 },
+      "minimum": -10000,
+      "maximum": 2100
+    },
+    "yearRange": {
+      "type": "object",
+      "required": ["start", "end"],
+      "additionalProperties": false,
+      "properties": {
+        "start": { "$ref": "#/$defs/year" },
+        "end": { "$ref": "#/$defs/year" },
+        "fuzzy": {
+          "description": "true, wenn die Grenzen ungefähr sind (\"um 1200\").",
+          "type": "boolean",
+          "default": false
+        }
+      }
+    },
+    "evidence": {
+      "description": "Belegstatus. archaeological/written/pictorial = belegt; reconstruction = wissenschaftlich erschlossen; artistic = künstlerische Interpretation.",
+      "type": "string",
+      "enum": ["archaeological", "written", "pictorial", "reconstruction", "artistic"]
+    },
+    "setting": {
+      "type": "string",
+      "enum": ["rural", "urban", "any"]
+    },
+    "status": {
+      "description": "Redaktionsstatus: draft = Entwurf, review = in Fachprüfung, approved = freigegeben.",
+      "type": "string",
+      "enum": ["draft", "review", "approved"]
+    },
+    "statement": {
+      "description": "Eine einzelne, belegbare Aussage.",
+      "type": "object",
+      "required": ["text", "evidence", "sources"],
+      "additionalProperties": false,
+      "properties": {
+        "text": { "$ref": "#/$defs/localizedString" },
+        "evidence": { "$ref": "#/$defs/evidence" },
+        "sources": { "$ref": "#/$defs/sourceRefs" },
+        "note": { "$ref": "#/$defs/localizedString" }
+      }
+    },
+    "metric": {
+      "description": "Kennzahl, immer als Spanne mit Einheit und Quelle.",
+      "type": "object",
+      "required": ["key", "min", "max", "unit", "evidence", "sources"],
+      "additionalProperties": false,
+      "properties": {
+        "key": {
+          "description": "Vergleichbare Kennzahl über Zeitschnitte hinweg, z. B. living_area_m2, work_hours_per_day.",
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_]*$"
+        },
+        "label": { "$ref": "#/$defs/localizedString" },
+        "min": { "type": "number" },
+        "max": { "type": "number" },
+        "typical": { "type": "number" },
+        "unit": {
+          "description": "Einheit, z. B. m2, h, km, percent, years, persons, work_hours.",
+          "type": "string",
+          "minLength": 1
+        },
+        "per": {
+          "description": "Bezugsgröße, z. B. household, person, day.",
+          "type": "string"
+        },
+        "evidence": { "$ref": "#/$defs/evidence" },
+        "sources": { "$ref": "#/$defs/sourceRefs" },
+        "note": { "$ref": "#/$defs/localizedString" }
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "$schema": "../../schema/region.schema.json",
+  "id": "central-europe",
+  "parent": "europe",
+  "title": { "de": "Mitteleuropa", "en": "Central Europe" },
+  "description": { "de": "Etwa das Gebiet des heutigen Deutschlands, Österreichs, der Schweiz und angrenzender Regionen." },
+  "bbox": [5.5, 45.5, 17.5, 55.5]
+}

@@ -1,0 +1,8 @@
+{
+  "$schema": "../../schema/timeslice.schema.json",
+  "id": "ce-0100",
+  "anchorYear": 100,
+  "range": { "start": 50, "end": 150, "fuzzy": true },
+  "title": { "de": "um 100 n. Chr." },
+  "epochs": [{ "region": "central-europe", "label": { "de": "Römische Kaiserzeit" } }]
+}

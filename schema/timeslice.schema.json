@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://history-explorer.example/schema/timeslice.schema.json",
+  "title": "Zeitschnitt",
+  "description": "Ein Ankerpunkt auf der Zeitleiste (z. B. \"um 1200\"). Epochenbegriffe gelten pro Region.",
+  "type": "object",
+  "required": ["id", "anchorYear", "range", "title", "epochs"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "id": { "$ref": "common.schema.json#/$defs/id" },
+    "anchorYear": { "$ref": "common.schema.json#/$defs/year" },
+    "range": { "$ref": "common.schema.json#/$defs/yearRange" },
+    "title": { "$ref": "common.schema.json#/$defs/localizedString" },
+    "summary": { "$ref": "common.schema.json#/$defs/localizedLevels" },
+    "epochs": {
+      "description": "Epochenbezeichnung je Region, z. B. Hochmittelalter für Mitteleuropa.",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["region", "label"],
+        "additionalProperties": false,
+        "properties": {
+          "region": { "$ref": "common.schema.json#/$defs/id" },
+          "label": { "$ref": "common.schema.json#/$defs/localizedString" }
+        }
+      }
+    }
+  }
+}
