@@ -6,6 +6,8 @@ Geschichtsunterricht vermittelt oft, *was wann passiert ist*. History Explorer z
 
 > Status: Konzeptphase · siehe [PLAN.md](PLAN.md)
 
+[![Inhalte prüfen](https://github.com/elmohuppi-stack/history-explorer/actions/workflows/validate.yml/badge.svg)](https://github.com/elmohuppi-stack/history-explorer/actions/workflows/validate.yml)
+
 ---
 
 ## Idee
@@ -186,9 +188,6 @@ Inhalte werden per Pull Request eingereicht und durchlaufen eine fachliche Prüf
 
 ## Lizenz
 
-Geplant:
-
-- **Inhalte:** CC BY-SA 4.0 (Open Educational Resource)
-- **Code:** MIT
-
-Bildmaterial Dritter trägt die jeweils angegebene Lizenz.
+- **Inhalte** (`content/`, `docs/`, README, PLAN): [CC BY-SA 4.0](LICENSE-CONTENT.md) – Open Educational Resource
+- **Code** (`scripts/`, `schema/`, `src/`): [MIT](LICENSE)
+- **Bilder Dritter:** jeweils die in `content/media/*.json` angegebene Lizenz

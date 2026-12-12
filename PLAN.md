@@ -60,7 +60,7 @@ Dieser Plan führt von der Idee zu einem überprüfbaren MVP und skizziert den A
 - [x] JSON Schemas: `common`, `entry`, `source`, `media`, `timeslice`, `region`, `group`, `topic`, `day-in-life`
 - [x] Prüfskript `npm run validate` (Schema, Querverweise, Freigaberegeln)
 - [x] Beispielinhalte für alle Schemas
-- [ ] Prüfskript in CI einbinden (z. B. GitHub Actions bei jedem Pull Request)
+- [x] Prüfskript in CI einbinden (GitHub Actions bei jedem Push und Pull Request)
 - [ ] Projekt aufsetzen: Astro + TypeScript + Vue-Inseln
 - [ ] Routing nach Würfel-Logik: `/zeit/1200/wohnen?gruppe=bauern`
 - [ ] Komponenten: Zeitleiste, Themenkarte, Vergleichsansicht, Belegstatus-Badge, Quellenliste, Zahlenvisualisierung mit Spanne
