@@ -1,10 +1,10 @@
 # History Explorer
 
-**Eine interaktive Reise durch den Alltag der Menschen – von der Antike bis heute.**
+**Geschichte durch die Augen der Menschen, die sie erlebt haben.**
 
-Geschichtsunterricht vermittelt oft, *was wann passiert ist*. History Explorer zeigt, **wie Menschen tatsächlich gelebt haben**: wie sie wohnten, was sie aßen, wie sie arbeiteten – und wie sich das über Jahrhunderte verändert hat.
+Die meisten Darstellungen erzählen, *was wann passiert ist*. History Explorer zeigt, **wie Menschen tatsächlich gelebt und gedacht haben**: wie sie wohnten, was sie aßen, wie sie arbeiteten, was sie wussten und was nicht. Der Zugang sind Lebensgeschichten – berühmte und unbekannte, reale und erfundene.
 
-> Status: Konzeptphase · siehe [PLAN.md](PLAN.md)
+> Status: Konzeptphase · siehe [PLAN.md](PLAN.md) · Personenpool in [docs/personen.md](docs/personen.md)
 
 [![Inhalte prüfen](https://github.com/elmohuppi-stack/history-explorer/actions/workflows/validate.yml/badge.svg)](https://github.com/elmohuppi-stack/history-explorer/actions/workflows/validate.yml)
 
@@ -12,71 +12,89 @@ Geschichtsunterricht vermittelt oft, *was wann passiert ist*. History Explorer z
 
 ## Idee
 
-Statt eines Zeitstrahls aus Jahreszahlen und Herrschern bietet History Explorer eine erkundbare Wissenswelt mit drei verknüpften Perspektiven:
+Biographien machen Geschichte anschaulich, weil sich an einem Menschen viele Seiten seiner Zeit zugleich zeigen. Richard Wagner war Komponist – aber auch Teilnehmer am Dresdner Maiaufstand 1849, wurde steckbrieflich gesucht und floh in die Schweiz. Wie wohnte er, wovon lebte er, wie lange brauchte ein Brief?
 
-| Perspektive | Frage |
+History Explorer ist **kein vollständiger Geschichtsunterricht**, sondern eine Sammlung von **Schlaglichtern**: Blickwinkel, die in Schule, Büchern und Dokumentationen oft zu kurz kommen.
+
+Das persönliche Schlaglicht ist der Eingang zum größeren Bild. Wagners Flucht führt in die **Revolution von 1848/49**: Dort treffen wir Bakunin und Semper auf den Dresdner Barrikaden, Bismarck auf seinem Gut, Marx in seiner Kölner Redaktion, einen Gesellen auf der Berliner Barrikade und eine Dienstmagd hinter dem Fenster – und lesen, was die Zeitungen der verschiedenen Lager darüber schrieben.
+
+```
+Person  ──►  Brennpunkt  ──►  Alltag
+(Eingang)    (das große Bild)  (Hintergrund)
+```
+
+### Erleben statt nur informieren
+
+Geschichte soll lebendig sein und den Leser hineinziehen: erzählte Szenen, Stimmen aus Briefen und Zeitungen, Bilder der Zeit, Ton, und Momente, in denen der Leser selbst Stellung bezieht. Was davon belegt und was ausgemalt ist, zeigt jederzeit ein Schalter **„Was ist belegt?“**.
+
+### Zielgruppe
+
+**Alle, die neugierig sind** – ähnlich wie das Publikum eines Museums: Jugendliche, Erwachsene, Ältere, Familien. Schulen sind ein möglicher Einsatzort, aber nicht der Maßstab. Für jedes Alter soll etwas dabei sein.
+
+### Tiefe in Schichten
+
+Wie in einer guten Ausstellung kann jede Person und jedes Thema unterschiedlich tief erkundet werden:
+
+1. **Auf einen Blick** – ein Bild, ein Satz
+2. **Die Geschichte** – für Neugierige
+3. **Hintergrund** – Alltag, Zusammenhänge, Zeitgenossen
+4. **Quellen und Belege** – für alle, die es genau wissen wollen
+
+## Formate
+
+| Format | Frage |
 |---|---|
-| **Zeit** | Was hat sich wann verändert? |
-| **Raum** | Wie sah die Welt damals aus – Städte, Häuser, Wege? |
-| **Mensch** | Wie lebten Bauern, Handwerkerinnen, Kaufleute, Kinder, Arme und Reiche? |
+| **Brennpunkt** | Wie erlebten ganz verschiedene Menschen dasselbe große Ereignis? |
+| **Die Zeitung von morgen** | Wie berichteten Zeitungen verschiedener Lager über dasselbe Ereignis? |
+| **Wo stehst du?** | Welche Forderung der Zeit würdest du unterstützen – und wer dachte damals genauso? |
+| **Ein Leben** | Welchen Weg nahm dieser Mensch – und was zeigt jede Station über seine Zeit? |
+| **Alltag** | Wie wohnte, aß und arbeitete man an diesem Ort zu dieser Zeit? |
+| **Was wussten sie damals?** | Was kannte und glaubte man – und was wusste noch niemand? |
+| **Gleichzeitig** | Wer lebte zur selben Zeit, wie erlebten andere Menschen dieselbe Welt? |
+| **Mit eigenen Worten** | Was steht in Briefen, Tagebüchern, Steckbriefen, Gerichtsakten? |
+| **Was kostete das?** | Wie lange musste man für Brot, Kerzen oder eine Reise arbeiten? |
 
-Das Kernstück ist der **Themenvergleich**: Ein Thema (z. B. Wohnen) wird über mehrere Zeitschnitte nebeneinandergestellt – Veränderung wird unmittelbar sichtbar.
+Das Kernstück ist der **Brennpunkt**: Über eine Person betritt man ein großes Ereignis und sieht es durch viele Augen. Von jeder Station einer Biographie führen Wege in den Alltag, das Wissen und die Zeitgenossen dieser Zeit.
 
-## Zielgruppe
+### Personen
 
-- **Primär:** Schülerinnen und Schüler der Sekundarstufe I (Klasse 6–10) und ihre Lehrkräfte
-- **Sekundär:** Geschichtsinteressierte Erwachsene, Museen, Familien
+- **Real und erfunden.** Reale Personen zeigen, wie es tatsächlich war. Erfundene Figuren zeigen, wie es typischerweise war; sie sind immer als erfunden gekennzeichnet, jede ihrer Stationen ist belegt.
+- **Berühmt und unbekannt.** Bekannte Personen mit unbekannten Seiten stehen neben Menschen, die nicht Geschichte geschrieben, sondern in ihr gelebt haben – oft mit eigener Stimme in Tagebüchern und Erinnerungen.
+- **Region offen, Schwerpunkt Mitteleuropa.** Lebenswege dürfen über Grenzen führen.
 
-## Funktionen
-
-### MVP (Version 0.1)
-
-- **Zeitreise** – Zeitschnitt wählen, Lebenswelt dieser Zeit erkunden
-- **Themenvergleich** – ein Thema über alle Zeitschnitte per Schieberegler oder Nebeneinander-Ansicht vergleichen
-- **Ein Tag im Leben** – einen fiktiven, aber belegten Menschen durch seinen Alltag begleiten
-- **Belegstatus** – jede Aussage ist gekennzeichnet als *archäologisch/schriftlich belegt*, *wissenschaftliche Rekonstruktion* oder *künstlerische Interpretation*
-- **Deep-Links** – jede Ansicht (Zeit + Thema + Gruppe) hat eine teilbare URL für den Unterricht
-
-**Inhaltlicher Umfang des MVP:**
-
-| Dimension | Umfang |
-|---|---|
-| Region | Mitteleuropa |
-| Zeitschnitte | um 100 · um 1200 · um 1850 · um 1960 |
-| Themen | Wohnen · Ernährung · Arbeit |
-| Gruppen | 2–3 pro Zeitschnitt (Stadt/Land, arm/reich) |
-
-### Später
-
-Historische Karten, weitere Regionen und Epochen, Kleidung, Technik, Mobilität, Medizin, Militär, Religion, Quellenarbeit, isometrische Stadtansichten, 3D-Rekonstruktionen, Lernmissionen und Simulationen. Details in [PLAN.md](PLAN.md).
+Erster Brennpunkt: **Die Revolution 1848/49**, mit Richard Wagner als Eingang. Weitere Personen und spätere Brennpunkte: [docs/personen.md](docs/personen.md).
 
 ## Grundsätze
 
-1. **Nicht eine Geschichte erzählen.** Epochenbegriffe wie „Mittelalter" gelten für eine Region, nicht für die Welt.
-2. **Nicht alle Menschen lebten gleich.** Jeder Inhalt ist einer sozialen Gruppe zugeordnet.
-3. **Rekonstruktion ist nicht Tatsache.** Belegstatus und Quelle sind Pflichtfelder.
-4. **Kein geradliniger Fortschritt.** Verbesserungen und Verschlechterungen werden gleichermaßen gezeigt.
-5. **Zahlen sind Spannen.** Werte immer mit Zeitraum, Bandbreite und Quelle; Preise in Arbeitszeit statt Währung.
+1. **Blickwinkel vor Vollständigkeit.** Jede Person, jedes Thema muss etwas zeigen, das sonst zu kurz kommt.
+2. **Nicht alle Menschen lebten gleich.** Jeder Inhalt ist einer sozialen Gruppe und einem Ort zugeordnet.
+3. **Berühmt heißt nicht typisch.** Jede Person ist eingeordnet: repräsentativ, außergewöhnlich, Zeitzeuge, nur überliefert oder erfunden.
+4. **Rekonstruktion ist nicht Tatsache.** Belegstatus und Quelle sind Pflichtfelder.
+5. **Kein geradliniger Fortschritt.** Verbesserungen und Verschlechterungen werden gleichermaßen gezeigt.
+6. **Zahlen sind Spannen.** Werte immer mit Zeitraum, Bandbreite und Quelle; Preise in Arbeitszeit statt Währung.
+7. **Epochenbegriffe gelten für eine Region**, nicht für die Welt.
 
 ## Architektur
 
-Inhalte und Darstellung sind strikt getrennt. Jeder Inhalt ist ein Punkt im Würfel **Zeit × Region × Thema × Gruppe**; alle Ansichten sind Schnitte durch diesen Würfel.
+Inhalte und Darstellung sind strikt getrennt. **Personen** sind der Einstieg, **Brennpunkte** bündeln ein großes Ereignis mit Karte, Perspektiven, Zeitungen und Forderungen. Stationen und Brennpunkte verweisen auf **Alltagseinträge**, die im Würfel **Zeit × Region × Thema × Gruppe** liegen und von mehreren Personen genutzt werden können. Jede Ansicht hat eine teilbare Adresse.
 
 ```
 content/              Inhalte als JSON, eine Datei pro Objekt, Dateiname = id
+  events/             Brennpunkte, z. B. Revolution 1848/49 (folgt)
+  persons/            Personen mit Lebensstationen (folgt)
   topics/             Themen (Wohnen, Ernährung, Arbeit …)
   regions/            Regionen, verschachtelbar (Europa → Mitteleuropa)
   groups/             Bevölkerungsgruppen
   timeslices/         Zeitschnitte mit regionalen Epochenbegriffen
-  entries/            Einträge (Thema × Zeitschnitt × Region × Gruppe)
-  days/               „Ein Tag im Leben"
+  entries/            Alltagseinträge (Thema × Zeitschnitt × Region × Gruppe)
+  days/               „Ein Tag im Leben“
   sources/            Quellenverzeichnis
   media/              Metadaten zu Bildern (Lizenz, Alt-Text, Belegstatus)
     files/            Bilddateien
 schema/               JSON Schemas (Draft 2020-12)
 scripts/validate.mjs  Prüft Schemas und Querverweise
 src/                  Web-App (folgt)
-docs/                 Redaktionsleitfaden, Stilguide, Didaktik (folgt)
+docs/                 Personenpool, Redaktionsleitfaden, Stilguide (teilweise folgt)
 ```
 
 ### Datenmodell
@@ -84,9 +102,11 @@ docs/                 Redaktionsleitfaden, Stilguide, Didaktik (folgt)
 | Schema | Zweck | Wichtigste Regeln |
 |---|---|---|
 | `common` | Gemeinsame Bausteine | Texte mehrsprachig (`de` Pflicht); Jahre negativ = v. Chr., kein Jahr 0 |
+| `event` *(folgt)* | Brennpunkt | Zeitraum, Orte und Ereignisse, Perspektiven, Zeitungsausschnitte, Forderungen; jede Aussage belegt |
+| `person` *(folgt)* | Person mit Lebensstationen | Art der Person Pflicht (repräsentativ, außergewöhnlich, Zeitzeuge, überliefert, erfunden); jede Station belegt und mit Ort und Zeit |
 | `topic`, `region`, `group` | Stammdaten | Regionen mit `parent` verschachtelbar |
 | `timeslice` | Zeitschnitt | Epochenbegriff **pro Region**, Ankerjahr innerhalb der Spanne |
-| `entry` | Eintrag | Jede Aussage mit Belegstatus und mind. einer Quelle; Kennzahlen als Spanne mit Einheit |
+| `entry` | Alltagseintrag | Jede Aussage mit Belegstatus und mind. einer Quelle; Kennzahlen als Spanne mit Einheit |
 | `day-in-life` | Tagesablauf | `fictional: true` ist Pflicht; jede Station belegt |
 | `source` | Quelle | Websites brauchen `url` und `accessed`; `verified` nach Prüfung am Original |
 | `media` | Bild/Modell | Alt-Text und Lizenz Pflicht; KI-Bilder immer `artistic`; Rekonstruktionen brauchen Quellen |
@@ -160,10 +180,11 @@ Bei Fehlern endet es mit Exit-Code 1 und ist damit für die CI geeignet.
 |---|---|---|
 | Frontend | Astro (statisch) mit Vue-Inseln | – |
 | Inhalte | JSON/Markdown im Repo + JSON Schema | Headless-CMS (Directus) |
-| Zeitstrahl, Vergleich | SVG + TypeScript | – |
+| Lebensweg, Zeitleiste, Vergleich | SVG + TypeScript | – |
 | Diagramme | ECharts oder D3 | – |
 | Bilder | WebP/AVIF, SVG | – |
-| Karten | – | MapLibre GL, PostGIS |
+| Karten | schematische Karte mit Zeitregler (SVG) | MapLibre GL, historische Karten |
+| Ton | Geräusche, Musik, gelesene Zitate (abschaltbar, mit Untertiteln) | – |
 | 3D | – | Three.js |
 | Hosting | Statisch, EU-Hosting | – |
 
@@ -171,7 +192,7 @@ Bei Fehlern endet es mit Exit-Code 1 und ist damit für die CI geeignet.
 
 - **Datenschutz:** kein Tracking, kein Login, keine externen CDNs oder Fonts, Hosting in der EU
 - **Barrierefreiheit:** WCAG 2.1 AA / BITV 2.0
-- **Geräte:** Touch-first, läuft auf Schul-iPads und älteren Laptops; Kernfunktionen ohne WebGL
+- **Geräte:** Touch-first, läuft auf Tablets, Smartphones und älteren Laptops; Kernfunktionen ohne WebGL
 - **Offline:** PWA mit herunterladbaren Inhaltspaketen
 - **Mehrsprachigkeit:** im Datenmodell vorgesehen, MVP nur Deutsch
 
@@ -180,7 +201,7 @@ Bei Fehlern endet es mit Exit-Code 1 und ist damit für die CI geeignet.
 Gesucht werden insbesondere:
 
 - Historikerinnen und Historiker für Recherche und Fachprüfung
-- Lehrkräfte für Didaktik und Praxistests
+- Menschen aus Museen und Vermittlung
 - Illustratorinnen und Illustratoren
 - Entwicklerinnen und Entwickler
 
